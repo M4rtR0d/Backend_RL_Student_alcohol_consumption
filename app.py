@@ -19,7 +19,7 @@ app = FastAPI(
 # Configurar CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://frontend-rn-sac-h9b5fthrc5c0e4f9.eastus-01.azurewebsites.net",
+    allow_origins=["https://frontend-ai-mr-b3hqebd8fqbjh0f7.centralus-01.azurewebsites.net",
                    "http://localhost:5173"],  # Para desarrollo local
     allow_credentials=True, # Permitir credenciales
     allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],  # Permitir todos los métodos
